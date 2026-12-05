@@ -1,5 +1,5 @@
 # NAME: AdBlock-Merged-Filter
-# UPDATED: 2026-12-04 18:41:26 (UTC+8)
+# UPDATED: 2026-12-05 10:56:24 (UTC+8)
 # Sources: Splash-Killer.list, BlockHttpDNS.list, AdBlock-Lite.list
 # TOTAL: 22775
 
@@ -12172,7 +12172,6 @@ HOST-SUFFIX,thrtle.com,REJECT
 HOST-SUFFIX,thztv.net,REJECT
 HOST-SUFFIX,tiads.time.com,REJECT
 HOST-SUFFIX,tianhuicun.com.cn,REJECT
-HOST-SUFFIX,tianji520.cn,REJECT
 HOST-SUFFIX,tianjinblg.com,REJECT
 HOST-SUFFIX,tianmidian.com,REJECT
 HOST-SUFFIX,tianshu-x.gtimg.cn,REJECT
@@ -12969,6 +12968,7 @@ HOST-SUFFIX,vivocha.com,REJECT
 HOST-SUFFIX,vizisense.net,REJECT
 HOST-SUFFIX,vizury.com,REJECT
 HOST-SUFFIX,vizzit.se,REJECT
+HOST-SUFFIX,vj.tianji520.cn,REJECT
 HOST-SUFFIX,vj.x-ssp.com,REJECT
 HOST-SUFFIX,vj0.42422277.com,REJECT
 HOST-SUFFIX,vkcdnservice.com,REJECT
@@ -21437,7 +21437,6 @@ HOST,thiscdn.com,REJECT
 HOST,thisiswaldo.com,REJECT
 HOST,thrtle.com,REJECT
 HOST,tianhuicun.com.cn,REJECT
-HOST,tianji520.cn,REJECT
 HOST,tianjinblg.com,REJECT
 HOST,tianshu-x.gtimg.cn,REJECT
 HOST,tibacta.com,REJECT
@@ -21985,6 +21984,7 @@ HOST,vivocha.com,REJECT
 HOST,vizisense.net,REJECT
 HOST,vizury.com,REJECT
 HOST,vizzit.se,REJECT
+HOST,vj.tianji520.cn,REJECT
 HOST,vkcdnservice.com,REJECT
 HOST,vlexokrako.com,REJECT
 HOST,vlitag.com,REJECT
