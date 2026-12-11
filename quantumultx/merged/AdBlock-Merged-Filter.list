@@ -1,7 +1,7 @@
 # NAME: AdBlock-Merged-Filter
-# UPDATED: 2026-12-10 17:45:55 (UTC+8)
+# UPDATED: 2026-12-11 18:56:48 (UTC+8)
 # Sources: Splash-Killer.list, BlockHttpDNS.list, AdBlock-Lite.list
-# TOTAL: 22770
+# TOTAL: 22766
 
 HOST-SUFFIX,24x7adservice.com,REJECT
 HOST-SUFFIX,2m3gdt0gc.de,REJECT
@@ -624,7 +624,6 @@ HOST-SUFFIX,100fenlm.com,REJECT
 HOST-SUFFIX,100widgets.com,REJECT
 HOST-SUFFIX,1017.cn,REJECT
 HOST-SUFFIX,101m3.com,REJECT
-HOST-SUFFIX,1024mzs.pw,REJECT
 HOST-SUFFIX,103092804.com,REJECT
 HOST-SUFFIX,103bees.com,REJECT
 HOST-SUFFIX,105app.com,REJECT
@@ -2894,7 +2893,6 @@ HOST-SUFFIX,b7sw62.pingshu8.xyz,REJECT
 HOST-SUFFIX,babator.com,REJECT
 HOST-SUFFIX,bablace.com,REJECT
 HOST-SUFFIX,babyboomboomads.com,REJECT
-HOST-SUFFIX,backbeatmedia.com,REJECT
 HOST-SUFFIX,backlink-test.de,REJECT
 HOST-SUFFIX,backlinkdino.de,REJECT
 HOST-SUFFIX,backlinks.com,REJECT
@@ -14011,7 +14009,6 @@ HOST,1.tongquee.com,REJECT
 HOST,100cpc.com,REJECT
 HOST,100widgets.com,REJECT
 HOST,101m3.com,REJECT
-HOST,1024mzs.pw,REJECT
 HOST,103092804.com,REJECT
 HOST,103bees.com,REJECT
 HOST,105app.com,REJECT
@@ -15257,7 +15254,6 @@ HOST,b5h7.com,REJECT
 HOST,babator.com,REJECT
 HOST,bablace.com,REJECT
 HOST,babyboomboomads.com,REJECT
-HOST,backbeatmedia.com,REJECT
 HOST,backlink-test.de,REJECT
 HOST,backlinkdino.de,REJECT
 HOST,backlinks.com,REJECT
