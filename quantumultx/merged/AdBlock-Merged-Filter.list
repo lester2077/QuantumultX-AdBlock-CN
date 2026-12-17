@@ -1,7 +1,7 @@
 # NAME: AdBlock-Merged-Filter
-# UPDATED: 2026-12-16 17:31:08 (UTC+8)
+# UPDATED: 2026-12-17 09:48:55 (UTC+8)
 # Sources: Splash-Killer.list, BlockHttpDNS.list, AdBlock-Lite.list
-# TOTAL: 22730
+# TOTAL: 22731
 
 HOST-SUFFIX,24x7adservice.com,REJECT
 HOST-SUFFIX,2m3gdt0gc.de,REJECT
@@ -133,6 +133,7 @@ HOST-SUFFIX,doubleclick-cn.net,REJECT
 HOST-SUFFIX,doubleclick.cn,REJECT
 HOST-SUFFIX,doubleclick.com,REJECT
 HOST-SUFFIX,doubleclick.ctfile.com,REJECT
+HOST-SUFFIX,doubleclick.ne.jp,REJECT
 HOST-SUFFIX,doubleclick.net,REJECT
 HOST-SUFFIX,doubleclick.uk.net,REJECT
 HOST-SUFFIX,doubleclicks.biz,REJECT
