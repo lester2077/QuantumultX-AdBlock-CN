@@ -1,7 +1,7 @@
 # NAME: AdBlock-Merged-Filter
-# UPDATED: 2026-12-17 09:48:55 (UTC+8)
+# UPDATED: 2026-12-18 08:44:34 (UTC+8)
 # Sources: Splash-Killer.list, BlockHttpDNS.list, AdBlock-Lite.list
-# TOTAL: 22731
+# TOTAL: 22729
 
 HOST-SUFFIX,24x7adservice.com,REJECT
 HOST-SUFFIX,2m3gdt0gc.de,REJECT
@@ -3873,7 +3873,6 @@ HOST-SUFFIX,click.tianya.cn,REJECT
 HOST-SUFFIX,click.tianyaui.cn,REJECT
 HOST-SUFFIX,click.tianyaui.com,REJECT
 HOST-SUFFIX,click.tv.repubblica.it,REJECT
-HOST-SUFFIX,click.tz.simba.taobao.com,REJECT
 HOST-SUFFIX,click.union.vip.com,REJECT
 HOST-SUFFIX,click.uve.mobile.sina.cn,REJECT
 HOST-SUFFIX,click.uve.weibo.com,REJECT
@@ -8647,7 +8646,6 @@ HOST-SUFFIX,mc.hujiang.com,REJECT
 HOST-SUFFIX,mc.weather.com.cn,REJECT
 HOST-SUFFIX,mcfg.sandai.net,REJECT
 HOST-SUFFIX,mcgi.v.qq.com,REJECT
-HOST-SUFFIX,mclick.simba.taobao.com,REJECT
 HOST-SUFFIX,mcloudglobal.com,REJECT
 HOST-SUFFIX,mcore.vcgame.cn,REJECT
 HOST-SUFFIX,mcprofits.com,REJECT
