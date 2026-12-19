@@ -1,7 +1,7 @@
 # NAME: AdBlock-Merged-Filter
-# UPDATED: 2026-12-19 08:38:48 (UTC+8)
+# UPDATED: 2026-12-20 07:55:13 (UTC+8)
 # Sources: Splash-Killer.list, BlockHttpDNS.list, AdBlock-Lite.list
-# TOTAL: 22729
+# TOTAL: 22730
 
 HOST-SUFFIX,24x7adservice.com,REJECT
 HOST-SUFFIX,2m3gdt0gc.de,REJECT
@@ -304,6 +304,7 @@ HOST-SUFFIX,quatanxuan2022.com,REJECT
 HOST-SUFFIX,rsgdtlpixkack.site,REJECT
 HOST-SUFFIX,rtlog.isnssdk.com,REJECT
 HOST-SUFFIX,s-adashx.ut.uc.cn,REJECT
+HOST-SUFFIX,s-adashx.ut.youku.com,REJECT
 HOST-SUFFIX,sdfp.snssdk.com,REJECT
 HOST-SUFFIX,sdgdtz.cn,REJECT
 HOST-SUFFIX,sdk.mobads.adwangmai.com,REJECT
@@ -378,6 +379,7 @@ HOST-SUFFIX,uyjmbaiogdtkgwt.com,REJECT
 HOST-SUFFIX,v6-adashx.ut.amap.com,REJECT
 HOST-SUFFIX,v6-adashx.ut.ele.me,REJECT
 HOST-SUFFIX,v6-adashx.ut.taobao.com,REJECT
+HOST-SUFFIX,v6-adashx.ut.youku.com,REJECT
 HOST-SUFFIX,vas-hl-x.snssdk.com,REJECT
 HOST-SUFFIX,video-cn.snssdk.com,REJECT
 HOST-SUFFIX,visit-server.inmobi-choice.io,REJECT
@@ -8823,7 +8825,6 @@ HOST-SUFFIX,minr.pw,REJECT
 HOST-SUFFIX,mip.yuelvxing.com,REJECT
 HOST-SUFFIX,mipcache.bdstatic.com,REJECT
 HOST-SUFFIX,mipengine.baidu.com,REJECT
-HOST-SUFFIX,mipujia.com,REJECT
 HOST-SUFFIX,mirtesen.ru,REJECT
 HOST-SUFFIX,mishop.pandora.xiaomi.com,REJECT
 HOST-SUFFIX,misosoup.io,REJECT
