@@ -1,7 +1,7 @@
 # NAME: AdBlock-Merged-Filter
-# UPDATED: 2026-12-25 09:25:40 (UTC+8)
+# UPDATED: 2026-12-26 09:18:01 (UTC+8)
 # Sources: Splash-Killer.list, BlockHttpDNS.list, AdBlock-Lite.list
-# TOTAL: 22731
+# TOTAL: 22725
 
 HOST-SUFFIX,24x7adservice.com,REJECT
 HOST-SUFFIX,2m3gdt0gc.de,REJECT
@@ -7333,7 +7333,6 @@ HOST-SUFFIX,j17.xiumu.cn,REJECT
 HOST-SUFFIX,j93557g.com,REJECT
 HOST-SUFFIX,ja.gamersky.com,REJECT
 HOST-SUFFIX,ja1.gamersky.com,REJECT
-HOST-SUFFIX,jackao.net,REJECT
 HOST-SUFFIX,jadcenter.com,REJECT
 HOST-SUFFIX,jads.co,REJECT
 HOST-SUFFIX,jagcn.com,REJECT
@@ -7578,7 +7577,6 @@ HOST-SUFFIX,k.kksgl.top,REJECT
 HOST-SUFFIX,k.qzzxjc.com,REJECT
 HOST-SUFFIX,k3bos.com,REJECT
 HOST-SUFFIX,k5zoom.com,REJECT
-HOST-SUFFIX,k99.cc,REJECT
 HOST-SUFFIX,kadam.ru,REJECT
 HOST-SUFFIX,kaitongyewu.com,REJECT
 HOST-SUFFIX,kameleoon.com,REJECT
@@ -10661,7 +10659,6 @@ HOST-SUFFIX,refbanners.website,REJECT
 HOST-SUFFIX,refer.wordpress.com,REJECT
 HOST-SUFFIX,referer.org,REJECT
 HOST-SUFFIX,referforex.com,REJECT
-HOST-SUFFIX,refericon.pl,REJECT
 HOST-SUFFIX,refersion.com,REJECT
 HOST-SUFFIX,refinedads.com,REJECT
 HOST-SUFFIX,reftagger.com,REJECT
@@ -12230,6 +12227,7 @@ HOST-SUFFIX,tns-gallup.dk,REJECT
 HOST-SUFFIX,tns-sifo.se,REJECT
 HOST-SUFFIX,toboads.com,REJECT
 HOST-SUFFIX,toc.io,REJECT
+HOST-SUFFIX,todayapp.tv,REJECT
 HOST-SUFFIX,todayjiaxiang.cn,REJECT
 HOST-SUFFIX,tokenads.com,REJECT
 HOST-SUFFIX,tollfreeforwarding.com,REJECT
@@ -12559,7 +12557,6 @@ HOST-SUFFIX,u.uc123.com,REJECT
 HOST-SUFFIX,u.yizuya.com,REJECT
 HOST-SUFFIX,u1.idongde.com,REJECT
 HOST-SUFFIX,u1.img.mobile.sina.cn,REJECT
-HOST-SUFFIX,u26u.com,REJECT
 HOST-SUFFIX,u349036.ff112222.com,REJECT
 HOST-SUFFIX,u51.me,REJECT
 HOST-SUFFIX,u5e.com,REJECT
@@ -18115,7 +18112,6 @@ HOST,j.credit.wwz114.cn,REJECT
 HOST,j.xingshangnet.com,REJECT
 HOST,j17.wenjutv.com,REJECT
 HOST,j93557g.com,REJECT
-HOST,jackao.net,REJECT
 HOST,jadcenter.com,REJECT
 HOST,jangonetwork.com,REJECT
 HOST,japanbros.com,REJECT
@@ -18240,7 +18236,6 @@ HOST,k.hbfls.vip,REJECT
 HOST,k.kksgl.top,REJECT
 HOST,k.qzzxjc.com,REJECT
 HOST,k5zoom.com,REJECT
-HOST,k99.cc,REJECT
 HOST,kadam.ru,REJECT
 HOST,kameleoon.com,REJECT
 HOST,kameleoon.eu,REJECT
@@ -20373,7 +20368,6 @@ HOST,refbanners.website,REJECT
 HOST,refer.wordpress.com,REJECT
 HOST,referer.org,REJECT
 HOST,referforex.com,REJECT
-HOST,refericon.pl,REJECT
 HOST,refersion.com,REJECT
 HOST,refinedads.com,REJECT
 HOST,reftagger.com,REJECT
@@ -21450,6 +21444,7 @@ HOST,tns-gallup.dk,REJECT
 HOST,tns-sifo.se,REJECT
 HOST,toboads.com,REJECT
 HOST,toc.io,REJECT
+HOST,todayapp.tv,REJECT
 HOST,todayjiaxiang.cn,REJECT
 HOST,tokenads.com,REJECT
 HOST,tollfreeforwarding.com,REJECT
@@ -21689,7 +21684,6 @@ HOST,u-on.eu,REJECT
 HOST,u.api.look.360.cn,REJECT
 HOST,u.ctrip.com,REJECT
 HOST,u.oppomobile.com,REJECT
-HOST,u26u.com,REJECT
 HOST,u5e.com,REJECT
 HOST,u6.gg,REJECT
 HOST,u88.cn,REJECT
