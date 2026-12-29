@@ -1,7 +1,7 @@
 # NAME: AdBlock-Merged-Filter
-# UPDATED: 2026-12-28 09:18:41 (UTC+8)
+# UPDATED: 2026-12-29 11:45:30 (UTC+8)
 # Sources: Splash-Killer.list, BlockHttpDNS.list, AdBlock-Lite.list
-# TOTAL: 22725
+# TOTAL: 22724
 
 HOST-SUFFIX,24x7adservice.com,REJECT
 HOST-SUFFIX,2m3gdt0gc.de,REJECT
@@ -7161,7 +7161,6 @@ HOST-SUFFIX,intelligentscissors.com,REJECT
 HOST-SUFFIX,intellimize.co,REJECT
 HOST-SUFFIX,intellitxt.com,REJECT
 HOST-SUFFIX,intely.cn,REJECT
-HOST-SUFFIX,intenthq.com,REJECT
 HOST-SUFFIX,intentiq.com,REJECT
 HOST-SUFFIX,inter1ads.com,REJECT
 HOST-SUFFIX,interact-analytics.com,REJECT
@@ -7805,6 +7804,7 @@ HOST-SUFFIX,leche69.com,REJECT
 HOST-SUFFIX,ledhenone.com,REJECT
 HOST-SUFFIX,ledian.pro,REJECT
 HOST-SUFFIX,lee789.com,REJECT
+HOST-SUFFIX,leeleo.top,REJECT
 HOST-SUFFIX,legenhit.com,REJECT
 HOST-SUFFIX,legolas-media.com,REJECT
 HOST-SUFFIX,legozu.com,REJECT
@@ -17997,7 +17997,6 @@ HOST,intellibanners.com,REJECT
 HOST,intelligencefocus.com,REJECT
 HOST,intelligentscissors.com,REJECT
 HOST,intellimize.co,REJECT
-HOST,intenthq.com,REJECT
 HOST,interact-analytics.com,REJECT
 HOST,interadv.net,REJECT
 HOST,interakt.ru,REJECT
