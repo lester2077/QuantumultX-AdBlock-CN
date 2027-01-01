@@ -1,7 +1,7 @@
 # NAME: AdBlock-Merged-Filter
-# UPDATED: 2026-12-31 09:45:11 (UTC+8)
+# UPDATED: 2027-01-01 09:56:37 (UTC+8)
 # Sources: Splash-Killer.list, BlockHttpDNS.list, AdBlock-Lite.list
-# TOTAL: 22724
+# TOTAL: 22725
 
 HOST-SUFFIX,24x7adservice.com,REJECT
 HOST-SUFFIX,2m3gdt0gc.de,REJECT
@@ -173,6 +173,7 @@ HOST-SUFFIX,googletagservices.com,REJECT
 HOST-SUFFIX,googletraveladservices-cn.com,REJECT
 HOST-SUFFIX,googletraveladservices.com,REJECT
 HOST-SUFFIX,gtm.trycanadashrm.com,REJECT
+HOST-SUFFIX,gxchlpsgdtcbd.online,REJECT
 HOST-SUFFIX,h-adashx.ut.alibaba.com,REJECT
 HOST-SUFFIX,h-adashx.ut.amap.com,REJECT
 HOST-SUFFIX,h-adashx.ut.ele.me,REJECT
@@ -1791,7 +1792,6 @@ HOST-SUFFIX,adnuntius.com,REJECT
 HOST-SUFFIX,adnxs.com,REJECT
 HOST-SUFFIX,adnxs.net,REJECT
 HOST-SUFFIX,adnyg.com,REJECT
-HOST-SUFFIX,adnz.co,REJECT
 HOST-SUFFIX,adobe-dns-2.adobe.com,REJECT
 HOST-SUFFIX,adobe-dns-3.adobe.com,REJECT
 HOST-SUFFIX,adobe-dns.adobe.com,REJECT
@@ -7605,6 +7605,7 @@ HOST-SUFFIX,kdmmm.cn,REJECT
 HOST-SUFFIX,kedeng.xin,REJECT
 HOST-SUFFIX,keepinfit.net,REJECT
 HOST-SUFFIX,keet1liod.com,REJECT
+HOST-SUFFIX,kefeng56.com,REJECT
 HOST-SUFFIX,kehalim.com,REJECT
 HOST-SUFFIX,kejet.com,REJECT
 HOST-SUFFIX,kejet.net,REJECT
@@ -14520,7 +14521,6 @@ HOST,adnium.com,REJECT
 HOST,adnmore.co.kr,REJECT
 HOST,adnow.com,REJECT
 HOST,adnuntius.com,REJECT
-HOST,adnz.co,REJECT
 HOST,adobetag.com,REJECT
 HOST,adocean.pl,REJECT
 HOST,adoftheyear.com,REJECT
@@ -18259,6 +18259,7 @@ HOST,kdl.huaxinsp.cn,REJECT
 HOST,kdmmm.cn,REJECT
 HOST,kedeng.xin,REJECT
 HOST,keet1liod.com,REJECT
+HOST,kefeng56.com,REJECT
 HOST,kehalim.com,REJECT
 HOST,kelun13.top,REJECT
 HOST,kenduktur.com,REJECT
