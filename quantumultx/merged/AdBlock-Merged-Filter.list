@@ -1,7 +1,7 @@
 # NAME: AdBlock-Merged-Filter
-# UPDATED: 2027-01-01 09:56:37 (UTC+8)
+# UPDATED: 2027-01-02 10:01:11 (UTC+8)
 # Sources: Splash-Killer.list, BlockHttpDNS.list, AdBlock-Lite.list
-# TOTAL: 22725
+# TOTAL: 22722
 
 HOST-SUFFIX,24x7adservice.com,REJECT
 HOST-SUFFIX,2m3gdt0gc.de,REJECT
@@ -1718,11 +1718,9 @@ HOST-SUFFIX,adm.86wan.com,REJECT
 HOST-SUFFIX,adm.baidu.cn,REJECT
 HOST-SUFFIX,adm.beimg.com,REJECT
 HOST-SUFFIX,adm.cloud.cnfol.com,REJECT
-HOST-SUFFIX,adm.easou.com,REJECT
 HOST-SUFFIX,adm.funshion.com,REJECT
 HOST-SUFFIX,adm.leju.com,REJECT
 HOST-SUFFIX,adm.myzaker.com,REJECT
-HOST-SUFFIX,adm.ps.easou.com,REJECT
 HOST-SUFFIX,adm.shinobi.jp,REJECT
 HOST-SUFFIX,adm.sina.com.cn,REJECT
 HOST-SUFFIX,adm.xmfish.com,REJECT
@@ -2740,7 +2738,6 @@ HOST-SUFFIX,asperencium.com,REJECT
 HOST-SUFFIX,assetize.com,REJECT
 HOST-SUFFIX,assets.2343sdxs.com,REJECT
 HOST-SUFFIX,assets.cntdy.mobi,REJECT
-HOST-SUFFIX,assets.ps.easou.com,REJECT
 HOST-SUFFIX,assoc-amazon.ca,REJECT
 HOST-SUFFIX,assoc-amazon.cn,REJECT
 HOST-SUFFIX,assoc-amazon.co.uk,REJECT
@@ -5379,6 +5376,7 @@ HOST-SUFFIX,eap.big5.enorth.com.cn,REJECT
 HOST-SUFFIX,eap.enorth.com.cn,REJECT
 HOST-SUFFIX,early-birds.io,REJECT
 HOST-SUFFIX,earnify.com,REJECT
+HOST-SUFFIX,easou.com,REJECT
 HOST-SUFFIX,easy-ads.com,REJECT
 HOST-SUFFIX,easy-dating.org,REJECT
 HOST-SUFFIX,easy-hit-counter.com,REJECT
@@ -12197,8 +12195,6 @@ HOST-SUFFIX,tjhhr.com,REJECT
 HOST-SUFFIX,tjhuajiantang.com,REJECT
 HOST-SUFFIX,tjj.com,REJECT
 HOST-SUFFIX,tjjs.km.com,REJECT
-HOST-SUFFIX,tjlog.easou.com,REJECT
-HOST-SUFFIX,tjlog.ps.easou.com,REJECT
 HOST-SUFFIX,tk.baidu.cn,REJECT
 HOST-SUFFIX,tk.baidu.com,REJECT
 HOST-SUFFIX,tkmdng.cn,REJECT
@@ -16840,6 +16836,7 @@ HOST,eacla.com,REJECT
 HOST,eanalyzer.de,REJECT
 HOST,early-birds.io,REJECT
 HOST,earnify.com,REJECT
+HOST,easou.com,REJECT
 HOST,easy-ads.com,REJECT
 HOST,easy-dating.org,REJECT
 HOST,easy-hit-counter.com,REJECT
